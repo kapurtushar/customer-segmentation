@@ -1,0 +1,601 @@
+CustomerID,Age,Annual_Income_k,Purchase_Frequency,Avg_Order_Value,Recency_Days,Preferred_Category,Gender,Annual_Spend,Cluster,Segment
+C1000,35,79.7,29,168.2,1,Fashion,Male,4877.8,2,VIP Loyalists
+C1001,54,87.0,3,165.76,112,Home,Male,497.28,0,Premium Occasional Shoppers
+C1002,58,65.8,4,11.73,110,Grocery,Female,46.92,3,At-Risk / Inactive
+C1003,32,69.7,25,146.19,13,Home,Female,3654.75,2,VIP Loyalists
+C1004,27,37.0,18,27.81,49,Fashion,Female,500.58,1,Budget Frequent Buyers
+C1005,23,36.9,24,33.38,30,Fashion,Male,801.12,1,Budget Frequent Buyers
+C1006,29,75.8,30,179.48,16,Fashion,Female,5384.4,2,VIP Loyalists
+C1007,48,63.3,6,27.26,210,Fashion,Female,163.56,3,At-Risk / Inactive
+C1008,36,92.6,31,114.79,20,Fashion,Male,3558.49,2,VIP Loyalists
+C1009,34,108.6,6,199.99,73,Fashion,Female,1199.94,0,Premium Occasional Shoppers
+C1010,32,115.3,30,119.07,10,Home,Female,3572.1,2,VIP Loyalists
+C1011,43,104.6,31,95.41,15,Fashion,Male,2957.71,2,VIP Loyalists
+C1012,37,91.8,23,100.91,20,Beauty,Male,2320.93,2,VIP Loyalists
+C1013,33,54.1,5,53.72,171,Home,Female,268.6,3,At-Risk / Inactive
+C1014,43,91.9,7,166.11,112,Fashion,Male,1162.77,0,Premium Occasional Shoppers
+C1015,20,35.2,32,10.29,29,Fashion,Female,329.28,1,Budget Frequent Buyers
+C1016,25,108.9,32,112.24,11,Home,Male,3591.68,2,VIP Loyalists
+C1017,34,34.1,39,28.73,46,Grocery,Female,1120.47,1,Budget Frequent Buyers
+C1018,27,18.3,29,34.03,21,Grocery,Male,986.87,1,Budget Frequent Buyers
+C1019,39,119.2,23,146.23,29,Home,Male,3363.29,2,VIP Loyalists
+C1020,31,89.2,23,155.88,13,Grocery,Female,3585.24,2,VIP Loyalists
+C1021,45,50.4,3,32.05,258,Home,Female,96.15,3,At-Risk / Inactive
+C1022,30,78.5,5,19.12,97,Grocery,Female,95.6,3,At-Risk / Inactive
+C1023,46,36.8,6,20.79,288,Grocery,Female,124.74,3,At-Risk / Inactive
+C1024,39,102.4,3,173.07,100,Electronics,Male,519.21,0,Premium Occasional Shoppers
+C1025,61,70.7,3,41.82,145,Fashion,Female,125.46,3,At-Risk / Inactive
+C1026,35,96.5,29,159.77,17,Grocery,Female,4633.33,2,VIP Loyalists
+C1027,28,31.0,28,23.78,24,Grocery,Male,665.84,1,Budget Frequent Buyers
+C1028,25,31.7,8,33.92,151,Home,Female,271.36,3,At-Risk / Inactive
+C1029,61,58.3,7,42.69,287,Grocery,Female,298.83,3,At-Risk / Inactive
+C1030,43,26.9,2,35.12,165,Beauty,Female,70.24,3,At-Risk / Inactive
+C1031,20,32.5,28,32.9,23,Home,Female,921.2,1,Budget Frequent Buyers
+C1032,36,85.2,32,144.7,3,Home,Male,4630.4,2,VIP Loyalists
+C1033,27,16.4,27,43.22,19,Fashion,Male,1166.94,1,Budget Frequent Buyers
+C1034,21,53.5,27,22.14,35,Grocery,Male,597.78,1,Budget Frequent Buyers
+C1035,51,74.0,3,34.89,86,Beauty,Male,104.67,3,At-Risk / Inactive
+C1036,21,26.8,26,25.81,20,Grocery,Female,671.06,1,Budget Frequent Buyers
+C1037,28,56.0,5,46.33,198,Fashion,Male,231.65,3,At-Risk / Inactive
+C1038,50,90.4,4,29.95,197,Grocery,Female,119.8,3,At-Risk / Inactive
+C1039,29,32.6,23,28.74,1,Grocery,Male,661.02,1,Budget Frequent Buyers
+C1040,33,80.5,4,217.27,41,Home,Female,869.08,0,Premium Occasional Shoppers
+C1041,39,78.3,35,146.57,18,Home,Female,5129.95,2,VIP Loyalists
+C1042,47,35.8,5,31.6,208,Home,Male,158.0,3,At-Risk / Inactive
+C1043,51,61.7,5,38.37,192,Home,Male,191.85,3,At-Risk / Inactive
+C1044,35,100.1,38,115.33,13,Home,Male,4382.54,2,VIP Loyalists
+C1045,31,36.4,23,24.84,1,Beauty,Female,571.32,1,Budget Frequent Buyers
+C1046,48,65.4,2,23.23,146,Home,Female,46.46,3,At-Risk / Inactive
+C1047,34,106.9,37,128.53,11,Home,Male,4755.61,2,VIP Loyalists
+C1048,26,63.9,24,128.53,12,Home,Female,3084.72,2,VIP Loyalists
+C1049,53,23.4,3,30.2,294,Grocery,Male,90.6,3,At-Risk / Inactive
+C1050,18,42.8,26,26.37,7,Grocery,Male,685.62,1,Budget Frequent Buyers
+C1051,29,31.9,24,15.46,29,Home,Female,371.04,1,Budget Frequent Buyers
+C1052,20,106.8,31,122.15,4,Home,Male,3786.65,2,VIP Loyalists
+C1053,39,35.6,4,51.04,204,Grocery,Male,204.16,3,At-Risk / Inactive
+C1054,39,43.4,7,38.38,224,Beauty,Female,268.66,3,At-Risk / Inactive
+C1055,67,108.7,8,158.37,74,Home,Male,1266.96,0,Premium Occasional Shoppers
+C1056,20,44.0,22,30.88,8,Fashion,Male,679.36,1,Budget Frequent Buyers
+C1057,20,27.6,34,19.53,9,Fashion,Male,664.02,1,Budget Frequent Buyers
+C1058,30,35.8,21,21.13,18,Fashion,Male,443.73,1,Budget Frequent Buyers
+C1059,31,21.1,31,24.96,29,Grocery,Female,773.76,1,Budget Frequent Buyers
+C1060,41,71.5,33,126.53,24,Electronics,Male,4175.49,2,VIP Loyalists
+C1061,30,34.7,36,24.14,36,Grocery,Male,869.04,1,Budget Frequent Buyers
+C1062,50,86.6,4,125.43,113,Electronics,Female,501.72,0,Premium Occasional Shoppers
+C1063,40,78.4,4,50.68,211,Beauty,Male,202.72,3,At-Risk / Inactive
+C1064,71,48.6,3,13.7,273,Beauty,Male,41.1,3,At-Risk / Inactive
+C1065,47,108.4,26,102.44,1,Electronics,Male,2663.44,2,VIP Loyalists
+C1066,28,29.0,5,40.85,221,Grocery,Male,204.25,3,At-Risk / Inactive
+C1067,56,54.0,4,31.05,174,Grocery,Female,124.2,3,At-Risk / Inactive
+C1068,40,95.8,26,162.5,20,Fashion,Female,4225.0,2,VIP Loyalists
+C1069,44,78.3,4,198.1,95,Home,Male,792.4,0,Premium Occasional Shoppers
+C1070,34,75.2,6,181.61,63,Home,Female,1089.66,0,Premium Occasional Shoppers
+C1071,30,69.9,27,138.66,29,Home,Male,3743.82,2,VIP Loyalists
+C1072,36,83.3,4,8.18,211,Fashion,Male,32.72,3,At-Risk / Inactive
+C1073,41,78.2,4,156.78,162,Fashion,Male,627.12,0,Premium Occasional Shoppers
+C1074,38,53.0,5,54.2,215,Grocery,Male,271.0,3,At-Risk / Inactive
+C1075,25,69.1,4,45.36,141,Electronics,Female,181.44,3,At-Risk / Inactive
+C1076,44,88.9,5,175.8,198,Home,Male,879.0,0,Premium Occasional Shoppers
+C1077,28,47.6,19,27.56,38,Grocery,Female,523.64,1,Budget Frequent Buyers
+C1078,39,83.7,3,35.05,190,Beauty,Male,105.15,3,At-Risk / Inactive
+C1079,65,36.0,4,38.65,145,Grocery,Female,154.6,3,At-Risk / Inactive
+C1080,21,46.3,32,30.32,26,Fashion,Male,970.24,1,Budget Frequent Buyers
+C1081,51,59.2,2,31.26,145,Fashion,Male,62.52,3,At-Risk / Inactive
+C1082,42,39.6,4,20.46,113,Fashion,Female,81.84,3,At-Risk / Inactive
+C1083,38,92.3,4,135.2,92,Beauty,Female,540.8,0,Premium Occasional Shoppers
+C1084,33,108.5,38,115.75,7,Electronics,Female,4398.5,2,VIP Loyalists
+C1085,42,84.5,24,140.82,5,Home,Male,3379.68,2,VIP Loyalists
+C1086,18,19.0,22,28.12,33,Home,Female,618.64,1,Budget Frequent Buyers
+C1087,20,37.6,27,23.07,24,Fashion,Male,622.89,1,Budget Frequent Buyers
+C1088,53,74.4,7,194.58,214,Home,Female,1362.06,0,Premium Occasional Shoppers
+C1089,34,33.8,27,46.61,43,Fashion,Female,1258.47,1,Budget Frequent Buyers
+C1090,26,39.4,21,27.05,5,Fashion,Female,568.05,1,Budget Frequent Buyers
+C1091,45,85.5,2,37.44,142,Home,Male,74.88,3,At-Risk / Inactive
+C1092,27,111.0,28,167.86,18,Home,Female,4700.08,2,VIP Loyalists
+C1093,46,62.7,4,137.21,52,Electronics,Female,548.84,0,Premium Occasional Shoppers
+C1094,26,26.9,26,23.33,18,Fashion,Male,606.58,1,Budget Frequent Buyers
+C1095,22,33.2,30,28.46,11,Fashion,Male,853.8,1,Budget Frequent Buyers
+C1096,28,34.2,34,26.11,3,Grocery,Male,887.74,1,Budget Frequent Buyers
+C1097,40,114.6,31,129.73,23,Beauty,Male,4021.63,2,VIP Loyalists
+C1098,46,94.8,5,180.96,172,Fashion,Female,904.8,0,Premium Occasional Shoppers
+C1099,39,81.5,30,103.63,25,Electronics,Female,3108.9,2,VIP Loyalists
+C1100,26,103.1,24,145.88,3,Electronics,Male,3501.12,2,VIP Loyalists
+C1101,22,21.9,27,27.33,19,Beauty,Female,737.91,1,Budget Frequent Buyers
+C1102,44,60.3,4,39.85,174,Beauty,Female,159.4,3,At-Risk / Inactive
+C1103,58,73.5,5,190.25,14,Home,Female,951.25,0,Premium Occasional Shoppers
+C1104,40,103.3,31,190.88,14,Home,Female,5917.28,2,VIP Loyalists
+C1105,54,54.2,4,27.99,197,Grocery,Female,111.96,3,At-Risk / Inactive
+C1106,27,38.6,25,39.63,19,Grocery,Female,990.75,1,Budget Frequent Buyers
+C1107,29,35.7,27,25.93,42,Beauty,Male,700.11,1,Budget Frequent Buyers
+C1108,23,26.5,19,26.85,10,Fashion,Male,510.15,1,Budget Frequent Buyers
+C1109,45,67.2,6,117.31,100,Fashion,Male,703.86,0,Premium Occasional Shoppers
+C1110,26,21.0,26,37.99,11,Beauty,Female,987.74,1,Budget Frequent Buyers
+C1111,34,47.1,2,50.19,253,Electronics,Male,100.38,3,At-Risk / Inactive
+C1112,75,49.5,1,45.8,146,Beauty,Female,45.8,3,At-Risk / Inactive
+C1113,50,32.8,4,15.08,126,Grocery,Male,60.32,3,At-Risk / Inactive
+C1114,46,98.8,7,153.95,93,Fashion,Female,1077.65,0,Premium Occasional Shoppers
+C1115,59,86.8,6,205.37,74,Home,Female,1232.22,0,Premium Occasional Shoppers
+C1116,41,114.4,4,110.48,159,Electronics,Female,441.92,0,Premium Occasional Shoppers
+C1117,29,39.2,19,33.61,8,Grocery,Male,638.59,1,Budget Frequent Buyers
+C1118,36,57.3,6,59.74,246,Grocery,Female,358.44,3,At-Risk / Inactive
+C1119,51,50.0,7,43.25,307,Home,Male,302.75,3,At-Risk / Inactive
+C1120,20,22.7,29,25.79,17,Grocery,Male,747.91,1,Budget Frequent Buyers
+C1121,36,94.4,26,151.15,11,Fashion,Female,3929.9,2,VIP Loyalists
+C1122,50,81.5,5,179.83,133,Electronics,Female,899.15,0,Premium Occasional Shoppers
+C1123,39,66.6,5,18.05,111,Electronics,Female,90.25,3,At-Risk / Inactive
+C1124,26,22.5,27,35.74,28,Electronics,Male,964.98,1,Budget Frequent Buyers
+C1125,28,25.1,34,23.99,5,Fashion,Male,815.66,1,Budget Frequent Buyers
+C1126,49,59.2,5,26.17,232,Grocery,Male,130.85,3,At-Risk / Inactive
+C1127,21,41.9,30,14.25,20,Grocery,Male,427.5,1,Budget Frequent Buyers
+C1128,53,15.6,3,36.91,184,Fashion,Male,110.73,3,At-Risk / Inactive
+C1129,55,62.3,5,33.85,139,Fashion,Male,169.25,3,At-Risk / Inactive
+C1130,46,91.2,31,79.75,5,Electronics,Male,2472.25,2,VIP Loyalists
+C1131,40,50.2,4,18.41,184,Fashion,Male,73.64,3,At-Risk / Inactive
+C1132,30,31.4,25,27.08,14,Grocery,Female,677.0,1,Budget Frequent Buyers
+C1133,22,32.9,21,39.05,23,Grocery,Male,820.05,1,Budget Frequent Buyers
+C1134,47,86.2,3,45.31,202,Electronics,Female,135.93,3,At-Risk / Inactive
+C1135,21,45.6,33,35.68,6,Grocery,Female,1177.44,1,Budget Frequent Buyers
+C1136,39,118.5,28,116.47,11,Electronics,Male,3261.16,2,VIP Loyalists
+C1137,48,88.4,30,146.72,10,Fashion,Male,4401.6,2,VIP Loyalists
+C1138,23,43.2,24,16.27,11,Fashion,Male,390.48,1,Budget Frequent Buyers
+C1139,42,111.3,31,132.84,18,Electronics,Female,4118.04,2,VIP Loyalists
+C1140,47,96.4,33,88.75,14,Electronics,Female,2928.75,2,VIP Loyalists
+C1141,24,52.8,16,38.09,41,Fashion,Female,609.44,1,Budget Frequent Buyers
+C1142,34,15.4,17,18.5,20,Grocery,Male,314.5,1,Budget Frequent Buyers
+C1143,43,98.6,21,152.89,10,Electronics,Male,3210.69,2,VIP Loyalists
+C1144,52,52.6,3,48.62,236,Beauty,Male,145.86,3,At-Risk / Inactive
+C1145,43,104.6,32,171.24,20,Home,Male,5479.68,2,VIP Loyalists
+C1146,52,100.7,5,151.96,178,Beauty,Female,759.8,0,Premium Occasional Shoppers
+C1147,57,104.9,5,163.58,136,Home,Male,817.9,0,Premium Occasional Shoppers
+C1148,25,99.9,38,101.65,21,Fashion,Female,3862.7,2,VIP Loyalists
+C1149,49,91.4,24,144.48,16,Home,Female,3467.52,2,VIP Loyalists
+C1150,64,56.3,1,33.87,354,Grocery,Female,33.87,3,At-Risk / Inactive
+C1151,49,37.1,5,54.78,179,Fashion,Male,273.9,3,At-Risk / Inactive
+C1152,60,98.5,7,188.65,108,Beauty,Female,1320.55,0,Premium Occasional Shoppers
+C1153,40,110.2,4,138.68,108,Home,Male,554.72,0,Premium Occasional Shoppers
+C1154,42,64.9,3,35.48,171,Grocery,Female,106.44,3,At-Risk / Inactive
+C1155,20,28.4,26,27.86,28,Grocery,Female,724.36,1,Budget Frequent Buyers
+C1156,34,81.8,29,96.06,3,Beauty,Male,2785.74,2,VIP Loyalists
+C1157,23,51.0,4,11.32,253,Grocery,Male,45.28,3,At-Risk / Inactive
+C1158,35,79.8,40,184.63,24,Home,Male,7385.2,2,VIP Loyalists
+C1159,33,85.5,32,159.07,18,Fashion,Female,5090.24,2,VIP Loyalists
+C1160,57,107.0,4,151.04,134,Electronics,Male,604.16,0,Premium Occasional Shoppers
+C1161,24,32.4,29,27.16,20,Grocery,Male,787.64,1,Budget Frequent Buyers
+C1162,47,92.7,26,134.4,16,Home,Female,3494.4,2,VIP Loyalists
+C1163,48,111.0,4,178.74,205,Fashion,Female,714.96,0,Premium Occasional Shoppers
+C1164,69,64.1,4,151.51,75,Home,Male,606.04,0,Premium Occasional Shoppers
+C1165,28,33.8,28,28.5,26,Fashion,Female,798.0,1,Budget Frequent Buyers
+C1166,34,22.0,30,39.38,19,Fashion,Female,1181.4,1,Budget Frequent Buyers
+C1167,25,32.4,25,23.49,19,Grocery,Female,587.25,1,Budget Frequent Buyers
+C1168,46,63.7,3,43.61,196,Home,Female,130.83,3,At-Risk / Inactive
+C1169,38,97.4,8,168.65,31,Beauty,Female,1349.2,0,Premium Occasional Shoppers
+C1170,35,44.5,21,29.79,25,Grocery,Female,625.59,1,Budget Frequent Buyers
+C1171,30,32.0,27,34.98,18,Fashion,Female,944.46,1,Budget Frequent Buyers
+C1172,54,66.0,5,36.07,175,Electronics,Female,180.35,3,At-Risk / Inactive
+C1173,43,85.2,7,130.07,43,Electronics,Female,910.49,0,Premium Occasional Shoppers
+C1174,22,53.3,27,35.09,19,Fashion,Female,947.43,1,Budget Frequent Buyers
+C1175,43,90.7,30,167.23,25,Home,Female,5016.9,2,VIP Loyalists
+C1176,48,46.3,6,40.31,186,Home,Female,241.86,3,At-Risk / Inactive
+C1177,43,95.2,36,161.42,21,Fashion,Female,5811.12,2,VIP Loyalists
+C1178,34,88.8,36,113.99,1,Fashion,Female,4103.64,2,VIP Loyalists
+C1179,25,46.8,29,17.51,33,Grocery,Male,507.79,1,Budget Frequent Buyers
+C1180,41,91.7,33,139.66,20,Electronics,Female,4608.78,2,VIP Loyalists
+C1181,30,44.7,32,15.26,28,Grocery,Female,488.32,1,Budget Frequent Buyers
+C1182,37,38.2,5,19.38,207,Electronics,Female,96.9,3,At-Risk / Inactive
+C1183,26,73.1,9,47.02,275,Fashion,Female,423.18,3,At-Risk / Inactive
+C1184,60,52.1,5,19.14,163,Grocery,Female,95.7,3,At-Risk / Inactive
+C1185,55,89.7,4,170.33,167,Home,Male,681.32,0,Premium Occasional Shoppers
+C1186,49,57.3,4,206.96,132,Electronics,Female,827.84,0,Premium Occasional Shoppers
+C1187,50,63.2,5,41.68,187,Fashion,Female,208.4,3,At-Risk / Inactive
+C1188,51,87.0,6,145.53,71,Electronics,Male,873.18,0,Premium Occasional Shoppers
+C1189,24,37.5,23,35.14,15,Grocery,Male,808.22,1,Budget Frequent Buyers
+C1190,43,30.1,1,38.06,154,Home,Female,38.06,3,At-Risk / Inactive
+C1191,46,60.7,6,57.53,237,Fashion,Female,345.18,3,At-Risk / Inactive
+C1192,44,67.5,28,90.23,3,Fashion,Female,2526.44,2,VIP Loyalists
+C1193,26,31.9,26,21.47,11,Beauty,Male,558.22,1,Budget Frequent Buyers
+C1194,51,80.3,5,210.59,168,Fashion,Male,1052.95,0,Premium Occasional Shoppers
+C1195,31,38.9,24,11.14,34,Home,Female,267.36,1,Budget Frequent Buyers
+C1196,44,64.4,5,23.16,100,Fashion,Male,115.8,3,At-Risk / Inactive
+C1197,39,91.7,5,155.25,113,Fashion,Female,776.25,0,Premium Occasional Shoppers
+C1198,45,83.2,3,34.12,215,Grocery,Female,102.36,3,At-Risk / Inactive
+C1199,33,41.7,34,25.83,11,Home,Male,878.22,1,Budget Frequent Buyers
+C1200,28,39.9,20,19.67,38,Fashion,Female,393.4,1,Budget Frequent Buyers
+C1201,59,49.0,3,54.71,265,Grocery,Male,164.13,3,At-Risk / Inactive
+C1202,65,52.2,11,32.27,205,Beauty,Male,354.97,3,At-Risk / Inactive
+C1203,22,44.9,9,25.22,10,Fashion,Male,226.98,1,Budget Frequent Buyers
+C1204,18,27.6,35,25.91,35,Grocery,Male,906.85,1,Budget Frequent Buyers
+C1205,29,43.2,21,18.9,1,Fashion,Male,396.9,1,Budget Frequent Buyers
+C1206,32,33.6,21,23.95,40,Fashion,Male,502.95,1,Budget Frequent Buyers
+C1207,27,18.9,27,19.49,27,Beauty,Male,526.23,1,Budget Frequent Buyers
+C1208,30,36.0,40,19.2,23,Home,Male,768.0,1,Budget Frequent Buyers
+C1209,35,24.3,2,53.01,214,Home,Male,106.02,3,At-Risk / Inactive
+C1210,35,48.0,1,45.34,261,Grocery,Female,45.34,3,At-Risk / Inactive
+C1211,33,60.2,4,38.94,152,Grocery,Male,155.76,3,At-Risk / Inactive
+C1212,22,77.0,6,34.53,228,Beauty,Female,207.18,3,At-Risk / Inactive
+C1213,45,112.8,24,93.5,15,Electronics,Female,2244.0,2,VIP Loyalists
+C1214,30,37.0,29,27.93,31,Home,Female,809.97,1,Budget Frequent Buyers
+C1215,23,34.5,19,31.64,42,Grocery,Male,601.16,1,Budget Frequent Buyers
+C1216,55,96.5,5,114.61,91,Electronics,Male,573.05,0,Premium Occasional Shoppers
+C1217,44,87.5,24,115.87,9,Home,Male,2780.88,2,VIP Loyalists
+C1218,53,46.9,4,16.02,232,Electronics,Male,64.08,3,At-Risk / Inactive
+C1219,30,96.4,31,202.94,30,Fashion,Male,6291.14,2,VIP Loyalists
+C1220,28,28.7,26,32.56,32,Grocery,Male,846.56,1,Budget Frequent Buyers
+C1221,71,57.6,4,35.05,205,Fashion,Male,140.2,3,At-Risk / Inactive
+C1222,27,81.7,28,160.09,28,Fashion,Male,4482.52,2,VIP Loyalists
+C1223,51,93.3,5,164.81,148,Home,Female,824.05,0,Premium Occasional Shoppers
+C1224,57,71.4,6,177.4,153,Fashion,Male,1064.4,0,Premium Occasional Shoppers
+C1225,36,47.9,3,31.21,260,Fashion,Male,93.63,3,At-Risk / Inactive
+C1226,53,96.4,5,233.63,119,Beauty,Female,1168.15,0,Premium Occasional Shoppers
+C1227,53,100.8,6,184.68,99,Electronics,Female,1108.08,0,Premium Occasional Shoppers
+C1228,41,102.9,31,104.68,1,Electronics,Female,3245.08,2,VIP Loyalists
+C1229,46,83.7,5,143.3,1,Fashion,Female,716.5,0,Premium Occasional Shoppers
+C1230,41,89.4,29,105.63,13,Electronics,Male,3063.27,2,VIP Loyalists
+C1231,53,46.5,3,47.69,212,Beauty,Female,143.07,3,At-Risk / Inactive
+C1232,30,25.5,22,23.0,40,Grocery,Female,506.0,1,Budget Frequent Buyers
+C1233,52,37.7,7,24.77,205,Home,Female,173.39,3,At-Risk / Inactive
+C1234,27,70.5,1,46.12,174,Grocery,Male,46.12,3,At-Risk / Inactive
+C1235,42,71.3,37,149.21,21,Home,Male,5520.77,2,VIP Loyalists
+C1236,59,101.4,6,174.37,125,Electronics,Male,1046.22,0,Premium Occasional Shoppers
+C1237,32,35.8,20,23.77,25,Home,Male,475.4,1,Budget Frequent Buyers
+C1238,42,61.4,8,145.2,109,Grocery,Male,1161.6,0,Premium Occasional Shoppers
+C1239,28,34.9,27,24.3,32,Grocery,Female,656.1,1,Budget Frequent Buyers
+C1240,50,52.8,5,25.62,138,Grocery,Male,128.1,3,At-Risk / Inactive
+C1241,57,94.8,8,197.58,170,Fashion,Female,1580.64,0,Premium Occasional Shoppers
+C1242,48,87.7,4,190.73,167,Beauty,Female,762.92,0,Premium Occasional Shoppers
+C1243,33,35.5,26,27.29,25,Beauty,Male,709.54,1,Budget Frequent Buyers
+C1244,30,38.0,29,16.77,28,Beauty,Male,486.33,1,Budget Frequent Buyers
+C1245,59,73.3,4,176.34,125,Fashion,Male,705.36,0,Premium Occasional Shoppers
+C1246,34,56.5,4,58.1,308,Home,Female,232.4,3,At-Risk / Inactive
+C1247,45,53.5,6,20.25,211,Grocery,Male,121.5,3,At-Risk / Inactive
+C1248,27,31.7,15,26.63,6,Grocery,Female,399.45,1,Budget Frequent Buyers
+C1249,38,90.6,29,133.7,16,Beauty,Male,3877.3,2,VIP Loyalists
+C1250,39,106.7,34,99.5,1,Fashion,Male,3383.0,2,VIP Loyalists
+C1251,28,78.5,39,212.63,5,Grocery,Female,8292.57,2,VIP Loyalists
+C1252,33,27.0,36,23.75,37,Grocery,Female,855.0,1,Budget Frequent Buyers
+C1253,24,76.3,4,51.41,193,Fashion,Male,205.64,3,At-Risk / Inactive
+C1254,38,134.0,31,175.83,15,Fashion,Female,5450.73,2,VIP Loyalists
+C1255,40,79.4,32,136.72,1,Fashion,Male,4375.04,2,VIP Loyalists
+C1256,47,71.0,6,171.55,129,Electronics,Female,1029.3,0,Premium Occasional Shoppers
+C1257,27,35.5,29,35.16,1,Grocery,Male,1019.64,1,Budget Frequent Buyers
+C1258,38,87.7,28,165.07,19,Electronics,Male,4621.96,2,VIP Loyalists
+C1259,33,24.2,35,27.73,11,Grocery,Male,970.55,1,Budget Frequent Buyers
+C1260,19,23.9,22,18.01,29,Grocery,Female,396.22,1,Budget Frequent Buyers
+C1261,57,98.9,5,155.96,84,Beauty,Male,779.8,0,Premium Occasional Shoppers
+C1262,37,56.1,4,29.14,282,Fashion,Male,116.56,3,At-Risk / Inactive
+C1263,28,38.3,37,31.75,32,Home,Male,1174.75,1,Budget Frequent Buyers
+C1264,54,92.7,4,190.32,80,Fashion,Female,761.28,0,Premium Occasional Shoppers
+C1265,36,68.3,6,50.72,242,Fashion,Male,304.32,3,At-Risk / Inactive
+C1266,34,41.5,26,8.51,13,Beauty,Male,221.26,1,Budget Frequent Buyers
+C1267,49,133.2,27,91.58,12,Electronics,Female,2472.66,2,VIP Loyalists
+C1268,28,33.3,33,10.64,1,Grocery,Female,351.12,1,Budget Frequent Buyers
+C1269,54,118.6,6,184.55,66,Fashion,Male,1107.3,0,Premium Occasional Shoppers
+C1270,55,101.7,8,223.35,75,Electronics,Female,1786.8,0,Premium Occasional Shoppers
+C1271,50,91.0,7,186.65,111,Fashion,Male,1306.55,0,Premium Occasional Shoppers
+C1272,33,92.9,35,143.93,13,Beauty,Male,5037.55,2,VIP Loyalists
+C1273,37,117.2,26,119.44,16,Home,Female,3105.44,2,VIP Loyalists
+C1274,44,105.3,6,112.59,151,Electronics,Male,675.54,0,Premium Occasional Shoppers
+C1275,57,50.8,3,32.86,235,Grocery,Male,98.58,3,At-Risk / Inactive
+C1276,32,95.1,4,17.52,148,Home,Female,70.08,3,At-Risk / Inactive
+C1277,32,76.7,25,131.65,22,Fashion,Female,3291.25,2,VIP Loyalists
+C1278,38,114.6,21,108.71,2,Home,Female,2282.91,2,VIP Loyalists
+C1279,53,61.7,6,44.01,163,Electronics,Male,264.06,3,At-Risk / Inactive
+C1280,43,38.6,5,54.34,160,Grocery,Male,271.7,3,At-Risk / Inactive
+C1281,30,99.7,34,189.92,38,Home,Male,6457.28,2,VIP Loyalists
+C1282,37,60.1,3,54.73,137,Fashion,Female,164.19,3,At-Risk / Inactive
+C1283,41,90.9,4,25.8,117,Grocery,Female,103.2,3,At-Risk / Inactive
+C1284,48,79.0,7,156.62,149,Electronics,Female,1096.34,0,Premium Occasional Shoppers
+C1285,22,76.1,3,59.38,188,Electronics,Female,178.14,3,At-Risk / Inactive
+C1286,49,95.4,5,159.74,53,Beauty,Male,798.7,0,Premium Occasional Shoppers
+C1287,32,33.6,13,32.94,31,Fashion,Female,428.22,1,Budget Frequent Buyers
+C1288,36,98.5,27,151.79,23,Fashion,Male,4098.33,2,VIP Loyalists
+C1289,65,78.6,8,22.76,244,Grocery,Male,182.08,3,At-Risk / Inactive
+C1290,31,24.1,24,21.44,26,Grocery,Female,514.56,1,Budget Frequent Buyers
+C1291,38,87.9,32,157.55,16,Electronics,Male,5041.6,2,VIP Loyalists
+C1292,29,38.2,16,22.21,18,Beauty,Male,355.36,1,Budget Frequent Buyers
+C1293,43,92.1,35,158.77,29,Fashion,Female,5556.95,2,VIP Loyalists
+C1294,28,30.5,30,28.88,25,Electronics,Male,866.4,1,Budget Frequent Buyers
+C1295,26,29.2,28,31.62,28,Fashion,Male,885.36,1,Budget Frequent Buyers
+C1296,33,47.9,1,25.91,87,Grocery,Male,25.91,3,At-Risk / Inactive
+C1297,34,28.6,27,22.2,17,Home,Female,599.4,1,Budget Frequent Buyers
+C1298,47,54.4,1,10.73,197,Electronics,Male,10.73,3,At-Risk / Inactive
+C1299,42,84.7,5,217.79,95,Electronics,Male,1088.95,0,Premium Occasional Shoppers
+C1300,29,32.0,22,24.72,21,Fashion,Male,543.84,1,Budget Frequent Buyers
+C1301,48,41.2,5,40.04,239,Grocery,Female,200.2,3,At-Risk / Inactive
+C1302,36,66.4,5,42.08,186,Home,Female,210.4,3,At-Risk / Inactive
+C1303,32,39.3,6,42.21,135,Electronics,Male,253.26,3,At-Risk / Inactive
+C1304,37,92.4,26,150.76,8,Electronics,Male,3919.76,2,VIP Loyalists
+C1305,43,106.2,7,188.15,159,Beauty,Female,1317.05,0,Premium Occasional Shoppers
+C1306,26,29.3,10,16.98,3,Fashion,Female,169.8,1,Budget Frequent Buyers
+C1307,57,117.5,4,169.49,182,Beauty,Female,677.96,0,Premium Occasional Shoppers
+C1308,29,24.4,31,21.6,32,Grocery,Female,669.6,1,Budget Frequent Buyers
+C1309,25,39.5,18,30.82,47,Home,Male,554.76,1,Budget Frequent Buyers
+C1310,26,32.8,36,27.21,22,Grocery,Female,979.56,1,Budget Frequent Buyers
+C1311,47,38.8,1,30.82,235,Home,Female,30.82,3,At-Risk / Inactive
+C1312,51,99.6,6,211.06,112,Home,Female,1266.36,0,Premium Occasional Shoppers
+C1313,44,72.2,4,18.14,247,Fashion,Male,72.56,3,At-Risk / Inactive
+C1314,43,83.7,8,145.82,54,Electronics,Male,1166.56,0,Premium Occasional Shoppers
+C1315,43,104.4,36,126.97,11,Beauty,Male,4570.92,2,VIP Loyalists
+C1316,49,81.9,1,181.67,94,Grocery,Female,181.67,0,Premium Occasional Shoppers
+C1317,47,92.1,37,128.94,26,Electronics,Male,4770.78,2,VIP Loyalists
+C1318,37,55.6,7,35.24,118,Fashion,Female,246.68,3,At-Risk / Inactive
+C1319,36,52.0,2,39.76,82,Home,Male,79.52,3,At-Risk / Inactive
+C1320,29,120.2,38,173.98,17,Fashion,Female,6611.24,2,VIP Loyalists
+C1321,53,101.9,6,212.3,122,Electronics,Female,1273.8,0,Premium Occasional Shoppers
+C1322,51,74.7,5,183.49,69,Home,Male,917.45,0,Premium Occasional Shoppers
+C1323,41,64.2,2,29.61,280,Electronics,Female,59.22,3,At-Risk / Inactive
+C1324,31,40.2,30,25.83,13,Fashion,Female,774.9,1,Budget Frequent Buyers
+C1325,56,94.9,4,122.53,80,Electronics,Male,490.12,0,Premium Occasional Shoppers
+C1326,35,85.4,7,140.91,102,Home,Female,986.37,0,Premium Occasional Shoppers
+C1327,57,91.9,6,180.89,137,Fashion,Female,1085.34,0,Premium Occasional Shoppers
+C1328,44,87.4,6,140.41,107,Fashion,Female,842.46,0,Premium Occasional Shoppers
+C1329,52,82.7,34,117.43,22,Electronics,Male,3992.62,2,VIP Loyalists
+C1330,62,75.7,6,168.93,105,Beauty,Female,1013.58,0,Premium Occasional Shoppers
+C1331,43,90.6,30,122.56,22,Electronics,Female,3676.8,2,VIP Loyalists
+C1332,39,24.0,34,29.2,29,Fashion,Male,992.8,1,Budget Frequent Buyers
+C1333,19,26.8,22,37.83,17,Beauty,Female,832.26,1,Budget Frequent Buyers
+C1334,48,88.8,3,168.97,112,Electronics,Female,506.91,0,Premium Occasional Shoppers
+C1335,26,52.5,7,55.12,233,Home,Male,385.84,3,At-Risk / Inactive
+C1336,36,99.9,31,173.02,12,Electronics,Male,5363.62,2,VIP Loyalists
+C1337,31,116.9,31,159.18,5,Electronics,Female,4934.58,2,VIP Loyalists
+C1338,45,75.9,2,178.72,95,Fashion,Male,357.44,0,Premium Occasional Shoppers
+C1339,51,71.4,1,174.5,122,Electronics,Male,174.5,0,Premium Occasional Shoppers
+C1340,27,34.3,25,26.28,7,Fashion,Female,657.0,1,Budget Frequent Buyers
+C1341,53,31.8,4,48.15,223,Home,Male,192.6,3,At-Risk / Inactive
+C1342,18,44.0,25,18.46,18,Beauty,Male,461.5,1,Budget Frequent Buyers
+C1343,25,35.8,26,37.07,20,Grocery,Female,963.82,1,Budget Frequent Buyers
+C1344,23,29.7,22,36.79,32,Fashion,Female,809.38,1,Budget Frequent Buyers
+C1345,22,76.1,4,36.29,113,Fashion,Male,145.16,3,At-Risk / Inactive
+C1346,54,71.2,4,42.14,175,Fashion,Male,168.56,3,At-Risk / Inactive
+C1347,43,71.4,29,110.7,10,Electronics,Female,3210.3,2,VIP Loyalists
+C1348,18,39.7,6,36.37,201,Home,Male,218.22,3,At-Risk / Inactive
+C1349,55,100.2,4,115.76,171,Electronics,Male,463.04,0,Premium Occasional Shoppers
+C1350,27,37.3,34,37.81,1,Grocery,Female,1285.54,1,Budget Frequent Buyers
+C1351,60,110.0,4,159.43,129,Home,Female,637.72,0,Premium Occasional Shoppers
+C1352,27,41.4,27,22.75,39,Fashion,Female,614.25,1,Budget Frequent Buyers
+C1353,31,45.7,3,20.74,253,Grocery,Female,62.22,3,At-Risk / Inactive
+C1354,47,63.2,2,41.13,106,Fashion,Female,82.26,3,At-Risk / Inactive
+C1355,29,42.8,33,37.04,32,Grocery,Female,1222.32,1,Budget Frequent Buyers
+C1356,34,45.1,2,46.75,194,Fashion,Male,93.5,3,At-Risk / Inactive
+C1357,52,105.6,8,170.35,14,Home,Female,1362.8,0,Premium Occasional Shoppers
+C1358,51,62.0,5,170.42,101,Electronics,Female,852.1,0,Premium Occasional Shoppers
+C1359,54,32.3,2,43.52,290,Home,Female,87.04,3,At-Risk / Inactive
+C1360,23,42.4,26,25.74,23,Grocery,Female,669.24,1,Budget Frequent Buyers
+C1361,62,66.7,2,32.21,205,Home,Female,64.42,3,At-Risk / Inactive
+C1362,42,125.8,30,131.57,13,Fashion,Female,3947.1,2,VIP Loyalists
+C1363,28,45.6,42,23.31,42,Grocery,Female,979.02,1,Budget Frequent Buyers
+C1364,19,32.5,34,32.06,27,Grocery,Female,1090.04,1,Budget Frequent Buyers
+C1365,44,35.9,3,26.89,243,Home,Male,80.67,3,At-Risk / Inactive
+C1366,25,97.5,28,186.2,13,Electronics,Male,5213.6,2,VIP Loyalists
+C1367,64,95.7,7,142.07,70,Electronics,Male,994.49,0,Premium Occasional Shoppers
+C1368,30,28.0,30,34.88,43,Fashion,Female,1046.4,1,Budget Frequent Buyers
+C1369,24,43.6,29,26.96,32,Grocery,Male,781.84,1,Budget Frequent Buyers
+C1370,37,62.2,5,47.25,157,Grocery,Female,236.25,3,At-Risk / Inactive
+C1371,27,27.0,25,27.72,8,Fashion,Female,693.0,1,Budget Frequent Buyers
+C1372,31,22.4,22,18.74,13,Grocery,Male,412.28,1,Budget Frequent Buyers
+C1373,19,44.5,24,26.37,19,Home,Female,632.88,1,Budget Frequent Buyers
+C1374,42,63.6,6,166.35,91,Fashion,Female,998.1,0,Premium Occasional Shoppers
+C1375,29,15.7,29,16.06,25,Grocery,Male,465.74,1,Budget Frequent Buyers
+C1376,38,27.1,4,39.79,239,Grocery,Female,159.16,3,At-Risk / Inactive
+C1377,28,74.9,3,59.16,225,Grocery,Female,177.48,3,At-Risk / Inactive
+C1378,42,54.1,6,22.7,251,Grocery,Female,136.2,3,At-Risk / Inactive
+C1379,49,56.0,3,31.86,191,Home,Male,95.58,3,At-Risk / Inactive
+C1380,30,50.8,5,52.29,187,Beauty,Female,261.45,3,At-Risk / Inactive
+C1381,53,93.7,5,193.62,108,Fashion,Female,968.1,0,Premium Occasional Shoppers
+C1382,19,38.6,28,15.75,27,Grocery,Male,441.0,1,Budget Frequent Buyers
+C1383,47,53.9,1,39.5,78,Electronics,Female,39.5,3,At-Risk / Inactive
+C1384,28,29.3,33,25.48,1,Grocery,Female,840.84,1,Budget Frequent Buyers
+C1385,65,101.6,2,183.4,155,Fashion,Male,366.8,0,Premium Occasional Shoppers
+C1386,24,75.6,22,81.66,9,Home,Female,1796.52,2,VIP Loyalists
+C1387,21,32.2,19,30.58,11,Electronics,Male,581.02,1,Budget Frequent Buyers
+C1388,27,41.6,25,22.17,20,Beauty,Male,554.25,1,Budget Frequent Buyers
+C1389,47,67.8,6,44.42,211,Beauty,Female,266.52,3,At-Risk / Inactive
+C1390,37,94.6,10,189.2,168,Beauty,Male,1892.0,0,Premium Occasional Shoppers
+C1391,57,53.2,3,29.09,202,Fashion,Male,87.27,3,At-Risk / Inactive
+C1392,25,64.7,9,35.94,186,Beauty,Male,323.46,3,At-Risk / Inactive
+C1393,59,74.1,7,167.39,123,Fashion,Female,1171.73,0,Premium Occasional Shoppers
+C1394,57,43.2,3,33.01,126,Electronics,Female,99.03,3,At-Risk / Inactive
+C1395,56,77.2,9,149.46,82,Electronics,Male,1345.14,0,Premium Occasional Shoppers
+C1396,46,104.1,7,177.34,115,Home,Male,1241.38,0,Premium Occasional Shoppers
+C1397,25,61.3,6,48.09,133,Fashion,Male,288.54,3,At-Risk / Inactive
+C1398,21,35.3,26,24.24,30,Home,Female,630.24,1,Budget Frequent Buyers
+C1399,41,26.7,4,35.67,173,Grocery,Male,142.68,3,At-Risk / Inactive
+C1400,29,68.0,4,41.55,255,Grocery,Female,166.2,3,At-Risk / Inactive
+C1401,36,70.1,3,168.1,95,Electronics,Female,504.3,0,Premium Occasional Shoppers
+C1402,30,101.7,30,153.72,13,Electronics,Female,4611.6,2,VIP Loyalists
+C1403,28,30.0,26,23.2,44,Grocery,Female,603.2,1,Budget Frequent Buyers
+C1404,51,46.6,2,47.25,157,Fashion,Male,94.5,3,At-Risk / Inactive
+C1405,45,41.4,5,33.39,153,Grocery,Female,166.95,3,At-Risk / Inactive
+C1406,30,41.4,4,29.59,121,Grocery,Female,118.36,3,At-Risk / Inactive
+C1407,37,61.2,3,130.6,103,Beauty,Female,391.8,0,Premium Occasional Shoppers
+C1408,52,76.8,5,177.47,143,Fashion,Female,887.35,0,Premium Occasional Shoppers
+C1409,22,38.6,26,22.0,22,Grocery,Male,572.0,1,Budget Frequent Buyers
+C1410,30,75.3,8,20.41,170,Beauty,Female,163.28,3,At-Risk / Inactive
+C1411,27,33.2,28,27.9,7,Fashion,Female,781.2,1,Budget Frequent Buyers
+C1412,53,90.7,7,173.96,142,Electronics,Female,1217.72,0,Premium Occasional Shoppers
+C1413,71,34.2,7,35.84,238,Electronics,Female,250.88,3,At-Risk / Inactive
+C1414,34,43.1,24,34.0,48,Grocery,Female,816.0,1,Budget Frequent Buyers
+C1415,49,98.2,4,137.73,118,Home,Male,550.92,0,Premium Occasional Shoppers
+C1416,31,30.5,30,33.42,13,Fashion,Male,1002.6,1,Budget Frequent Buyers
+C1417,45,83.1,3,157.32,114,Electronics,Female,471.96,0,Premium Occasional Shoppers
+C1418,29,22.2,25,30.92,31,Home,Male,773.0,1,Budget Frequent Buyers
+C1419,39,52.3,6,33.3,173,Grocery,Female,199.8,3,At-Risk / Inactive
+C1420,28,43.2,25,23.35,1,Grocery,Male,583.75,1,Budget Frequent Buyers
+C1421,22,29.9,19,29.3,33,Beauty,Male,556.7,1,Budget Frequent Buyers
+C1422,50,102.7,28,117.67,15,Grocery,Male,3294.76,2,VIP Loyalists
+C1423,18,38.6,28,18.7,16,Grocery,Male,523.6,1,Budget Frequent Buyers
+C1424,46,15.0,4,31.24,140,Fashion,Female,124.96,3,At-Risk / Inactive
+C1425,43,88.5,1,176.35,140,Electronics,Male,176.35,0,Premium Occasional Shoppers
+C1426,53,64.0,5,223.47,101,Beauty,Female,1117.35,0,Premium Occasional Shoppers
+C1427,20,15.0,24,26.49,19,Fashion,Female,635.76,1,Budget Frequent Buyers
+C1428,41,41.6,3,25.63,221,Grocery,Male,76.89,3,At-Risk / Inactive
+C1429,53,73.6,3,46.25,142,Electronics,Male,138.75,3,At-Risk / Inactive
+C1430,52,84.0,6,237.03,99,Electronics,Male,1422.18,0,Premium Occasional Shoppers
+C1431,30,32.6,23,34.96,42,Electronics,Male,804.08,1,Budget Frequent Buyers
+C1432,52,58.5,5,21.5,131,Beauty,Female,107.5,3,At-Risk / Inactive
+C1433,26,43.3,28,16.82,32,Grocery,Male,470.96,1,Budget Frequent Buyers
+C1434,54,54.0,9,35.56,134,Fashion,Male,320.04,3,At-Risk / Inactive
+C1435,43,111.0,31,145.86,17,Electronics,Male,4521.66,2,VIP Loyalists
+C1436,30,94.1,35,115.6,7,Electronics,Female,4046.0,2,VIP Loyalists
+C1437,36,39.2,5,20.45,215,Fashion,Female,102.25,3,At-Risk / Inactive
+C1438,32,52.4,5,43.83,108,Electronics,Female,219.15,3,At-Risk / Inactive
+C1439,28,37.5,28,32.93,1,Grocery,Female,922.04,1,Budget Frequent Buyers
+C1440,75,62.7,5,43.45,129,Home,Female,217.25,3,At-Risk / Inactive
+C1441,31,92.8,29,149.58,22,Home,Male,4337.82,2,VIP Loyalists
+C1442,21,45.6,25,38.32,29,Grocery,Male,958.0,1,Budget Frequent Buyers
+C1443,39,104.3,28,166.6,5,Fashion,Male,4664.8,2,VIP Loyalists
+C1444,18,35.3,19,24.92,32,Beauty,Female,473.48,1,Budget Frequent Buyers
+C1445,30,105.7,39,110.58,8,Electronics,Male,4312.62,2,VIP Loyalists
+C1446,23,39.6,26,34.09,39,Fashion,Female,886.34,1,Budget Frequent Buyers
+C1447,31,29.6,28,32.52,47,Fashion,Female,910.56,1,Budget Frequent Buyers
+C1448,44,80.4,5,172.72,134,Home,Female,863.6,0,Premium Occasional Shoppers
+C1449,19,27.1,20,47.66,46,Grocery,Female,953.2,1,Budget Frequent Buyers
+C1450,41,118.0,30,109.39,4,Fashion,Female,3281.7,2,VIP Loyalists
+C1451,50,112.7,32,183.6,18,Electronics,Male,5875.2,2,VIP Loyalists
+C1452,37,126.4,37,149.65,8,Electronics,Female,5537.05,2,VIP Loyalists
+C1453,30,27.8,29,33.83,18,Beauty,Female,981.07,1,Budget Frequent Buyers
+C1454,26,33.4,19,26.17,5,Electronics,Female,497.23,1,Budget Frequent Buyers
+C1455,18,42.5,20,24.36,8,Grocery,Male,487.2,1,Budget Frequent Buyers
+C1456,33,60.5,6,26.96,193,Grocery,Male,161.76,3,At-Risk / Inactive
+C1457,36,47.4,6,32.91,198,Grocery,Female,197.46,3,At-Risk / Inactive
+C1458,25,39.0,13,27.65,48,Beauty,Female,359.45,1,Budget Frequent Buyers
+C1459,41,45.9,1,39.08,201,Fashion,Female,39.08,3,At-Risk / Inactive
+C1460,36,78.3,32,153.11,3,Fashion,Female,4899.52,2,VIP Loyalists
+C1461,39,103.0,26,135.51,16,Electronics,Female,3523.26,2,VIP Loyalists
+C1462,25,31.9,27,25.98,24,Grocery,Female,701.46,1,Budget Frequent Buyers
+C1463,38,32.0,2,27.99,189,Fashion,Male,55.98,3,At-Risk / Inactive
+C1464,55,102.7,7,214.38,102,Electronics,Male,1500.66,0,Premium Occasional Shoppers
+C1465,56,55.1,4,47.77,131,Fashion,Male,191.08,3,At-Risk / Inactive
+C1466,30,40.2,29,40.3,42,Grocery,Male,1168.7,1,Budget Frequent Buyers
+C1467,56,79.2,6,38.45,234,Home,Female,230.7,3,At-Risk / Inactive
+C1468,26,64.2,1,32.33,258,Grocery,Male,32.33,3,At-Risk / Inactive
+C1469,38,101.2,38,88.42,10,Home,Male,3359.96,2,VIP Loyalists
+C1470,56,64.5,6,49.29,150,Grocery,Female,295.74,3,At-Risk / Inactive
+C1471,65,65.8,7,24.85,204,Fashion,Female,173.95,3,At-Risk / Inactive
+C1472,25,38.1,34,29.45,14,Grocery,Female,1001.3,1,Budget Frequent Buyers
+C1473,59,111.6,8,141.75,118,Home,Male,1134.0,0,Premium Occasional Shoppers
+C1474,22,30.3,26,35.03,7,Grocery,Male,910.78,1,Budget Frequent Buyers
+C1475,32,95.1,4,171.28,106,Home,Female,685.12,0,Premium Occasional Shoppers
+C1476,44,118.2,6,191.39,45,Fashion,Male,1148.34,0,Premium Occasional Shoppers
+C1477,30,30.7,27,26.87,35,Fashion,Male,725.49,1,Budget Frequent Buyers
+C1478,27,37.6,30,21.52,35,Grocery,Male,645.6,1,Budget Frequent Buyers
+C1479,40,80.2,19,146.69,8,Electronics,Male,2787.11,2,VIP Loyalists
+C1480,24,54.0,15,29.63,11,Fashion,Female,444.45,1,Budget Frequent Buyers
+C1481,33,56.2,3,41.74,198,Electronics,Female,125.22,3,At-Risk / Inactive
+C1482,54,60.4,4,40.36,186,Beauty,Female,161.44,3,At-Risk / Inactive
+C1483,50,72.5,2,44.06,172,Beauty,Female,88.12,3,At-Risk / Inactive
+C1484,35,93.8,21,99.61,18,Beauty,Female,2091.81,2,VIP Loyalists
+C1485,28,42.9,19,44.07,13,Fashion,Female,837.33,1,Budget Frequent Buyers
+C1486,37,62.3,6,45.67,275,Home,Female,274.02,3,At-Risk / Inactive
+C1487,41,75.2,8,40.38,167,Grocery,Male,323.04,3,At-Risk / Inactive
+C1488,53,68.7,4,51.64,203,Grocery,Male,206.56,3,At-Risk / Inactive
+C1489,31,29.2,20,31.68,36,Fashion,Male,633.6,1,Budget Frequent Buyers
+C1490,55,66.5,4,190.52,85,Home,Male,762.08,0,Premium Occasional Shoppers
+C1491,29,30.6,19,18.53,26,Fashion,Male,352.07,1,Budget Frequent Buyers
+C1492,49,78.4,32,147.99,8,Electronics,Male,4735.68,2,VIP Loyalists
+C1493,25,30.3,16,31.62,19,Grocery,Female,505.92,1,Budget Frequent Buyers
+C1494,32,34.9,12,26.47,23,Fashion,Female,317.64,1,Budget Frequent Buyers
+C1495,40,124.3,40,141.73,16,Fashion,Male,5669.2,2,VIP Loyalists
+C1496,45,96.2,5,140.92,71,Fashion,Female,704.6,0,Premium Occasional Shoppers
+C1497,54,91.9,19,180.11,11,Electronics,Female,3422.09,0,Premium Occasional Shoppers
+C1498,48,56.5,28,144.41,17,Electronics,Female,4043.48,2,VIP Loyalists
+C1499,56,72.4,7,205.58,118,Home,Male,1439.06,0,Premium Occasional Shoppers
+C1500,38,26.8,26,18.59,15,Grocery,Male,483.34,1,Budget Frequent Buyers
+C1501,47,81.6,6,188.33,92,Electronics,Male,1129.98,0,Premium Occasional Shoppers
+C1502,28,27.7,21,39.82,18,Grocery,Female,836.22,1,Budget Frequent Buyers
+C1503,25,17.6,26,27.96,37,Grocery,Male,726.96,1,Budget Frequent Buyers
+C1504,40,95.8,30,121.96,17,Electronics,Female,3658.8,2,VIP Loyalists
+C1505,25,62.4,9,51.35,76,Grocery,Female,462.15,1,Budget Frequent Buyers
+C1506,43,54.2,1,37.59,134,Fashion,Female,37.59,3,At-Risk / Inactive
+C1507,25,24.0,22,22.17,34,Beauty,Female,487.74,1,Budget Frequent Buyers
+C1508,38,52.3,4,12.0,122,Electronics,Male,48.0,3,At-Risk / Inactive
+C1509,30,24.3,32,16.82,17,Home,Female,538.24,1,Budget Frequent Buyers
+C1510,49,89.5,7,211.33,109,Electronics,Female,1479.31,0,Premium Occasional Shoppers
+C1511,23,25.4,19,13.37,33,Electronics,Male,254.03,1,Budget Frequent Buyers
+C1512,48,93.6,1,179.07,105,Electronics,Female,179.07,0,Premium Occasional Shoppers
+C1513,55,108.1,8,180.77,111,Fashion,Female,1446.16,0,Premium Occasional Shoppers
+C1514,22,50.3,5,44.35,244,Grocery,Female,221.75,3,At-Risk / Inactive
+C1515,29,27.4,28,18.07,22,Grocery,Female,505.96,1,Budget Frequent Buyers
+C1516,45,82.3,31,139.35,17,Fashion,Female,4319.85,2,VIP Loyalists
+C1517,53,55.6,6,13.86,241,Grocery,Female,83.16,3,At-Risk / Inactive
+C1518,35,45.5,25,30.82,34,Electronics,Male,770.5,1,Budget Frequent Buyers
+C1519,63,47.6,4,53.58,167,Fashion,Female,214.32,3,At-Risk / Inactive
+C1520,42,56.0,4,48.27,170,Grocery,Female,193.08,3,At-Risk / Inactive
+C1521,51,111.6,25,148.69,11,Fashion,Male,3717.25,2,VIP Loyalists
+C1522,31,104.6,28,139.87,13,Fashion,Male,3916.36,2,VIP Loyalists
+C1523,29,31.9,32,36.24,27,Grocery,Male,1159.68,1,Budget Frequent Buyers
+C1524,33,99.7,35,155.22,1,Fashion,Male,5432.7,2,VIP Loyalists
+C1525,54,48.9,2,32.39,206,Home,Female,64.78,3,At-Risk / Inactive
+C1526,45,98.7,4,202.72,198,Home,Male,810.88,0,Premium Occasional Shoppers
+C1527,28,23.1,33,21.92,18,Grocery,Female,723.36,1,Budget Frequent Buyers
+C1528,37,23.3,23,41.65,30,Grocery,Female,957.95,1,Budget Frequent Buyers
+C1529,43,89.1,32,133.35,14,Home,Female,4267.2,2,VIP Loyalists
+C1530,33,77.0,6,164.15,129,Home,Male,984.9,0,Premium Occasional Shoppers
+C1531,29,39.4,8,37.52,1,Grocery,Male,300.16,1,Budget Frequent Buyers
+C1532,23,34.3,16,29.08,30,Grocery,Female,465.28,1,Budget Frequent Buyers
+C1533,40,42.6,2,39.0,201,Beauty,Female,78.0,3,At-Risk / Inactive
+C1534,36,66.1,2,24.14,199,Electronics,Female,48.28,3,At-Risk / Inactive
+C1535,28,61.3,8,38.78,223,Home,Male,310.24,3,At-Risk / Inactive
+C1536,22,57.5,23,28.58,9,Fashion,Female,657.34,1,Budget Frequent Buyers
+C1537,18,49.9,29,26.54,31,Fashion,Female,769.66,1,Budget Frequent Buyers
+C1538,26,22.2,21,29.19,29,Fashion,Female,612.99,1,Budget Frequent Buyers
+C1539,45,82.5,2,149.63,109,Home,Male,299.26,0,Premium Occasional Shoppers
+C1540,36,46.4,7,31.33,256,Grocery,Male,219.31,3,At-Risk / Inactive
+C1541,36,109.3,18,119.33,8,Home,Male,2147.94,2,VIP Loyalists
+C1542,47,116.3,2,184.99,42,Electronics,Female,369.98,0,Premium Occasional Shoppers
+C1543,43,100.4,37,110.28,9,Fashion,Female,4080.36,2,VIP Loyalists
+C1544,59,58.9,6,43.63,227,Fashion,Female,261.78,3,At-Risk / Inactive
+C1545,35,83.7,24,108.89,7,Home,Female,2613.36,2,VIP Loyalists
+C1546,38,43.0,31,28.22,22,Fashion,Female,874.82,1,Budget Frequent Buyers
+C1547,35,94.1,24,131.64,25,Fashion,Male,3159.36,2,VIP Loyalists
+C1548,34,64.4,4,23.42,173,Home,Female,93.68,3,At-Risk / Inactive
+C1549,56,70.8,3,8.0,83,Grocery,Male,24.0,3,At-Risk / Inactive
+C1550,26,70.7,4,21.69,203,Grocery,Male,86.76,3,At-Risk / Inactive
+C1551,33,61.9,5,216.5,92,Fashion,Male,1082.5,0,Premium Occasional Shoppers
+C1552,32,75.8,33,146.04,10,Home,Male,4819.32,2,VIP Loyalists
+C1553,42,96.8,7,173.81,1,Electronics,Female,1216.67,0,Premium Occasional Shoppers
+C1554,52,81.1,9,170.4,161,Home,Male,1533.6,0,Premium Occasional Shoppers
+C1555,23,39.3,43,13.78,28,Fashion,Female,592.54,1,Budget Frequent Buyers
+C1556,50,92.3,28,176.54,6,Home,Female,4943.12,2,VIP Loyalists
+C1557,58,86.7,5,251.12,125,Home,Male,1255.6,0,Premium Occasional Shoppers
+C1558,57,75.9,2,188.43,135,Grocery,Male,376.86,0,Premium Occasional Shoppers
+C1559,18,34.9,27,25.59,2,Grocery,Female,690.93,1,Budget Frequent Buyers
+C1560,24,38.4,25,22.8,16,Beauty,Female,570.0,1,Budget Frequent Buyers
+C1561,52,42.8,6,26.1,108,Fashion,Male,156.6,3,At-Risk / Inactive
+C1562,45,62.3,5,24.87,109,Home,Female,124.35,3,At-Risk / Inactive
+C1563,41,50.2,3,32.35,208,Fashion,Male,97.05,3,At-Risk / Inactive
+C1564,32,49.8,1,27.54,158,Home,Male,27.54,3,At-Risk / Inactive
+C1565,32,16.2,35,31.0,37,Fashion,Male,1085.0,1,Budget Frequent Buyers
+C1566,48,26.0,2,58.68,127,Beauty,Male,117.36,3,At-Risk / Inactive
+C1567,26,40.9,14,19.4,35,Beauty,Female,271.6,1,Budget Frequent Buyers
+C1568,40,70.9,2,32.52,251,Grocery,Male,65.04,3,At-Risk / Inactive
+C1569,41,47.5,1,28.87,125,Beauty,Male,28.87,3,At-Risk / Inactive
+C1570,44,85.9,27,113.26,9,Electronics,Male,3058.02,2,VIP Loyalists
+C1571,37,34.6,2,25.14,195,Home,Female,50.28,3,At-Risk / Inactive
+C1572,46,48.6,5,32.97,95,Electronics,Female,164.85,3,At-Risk / Inactive
+C1573,25,22.1,31,30.92,16,Fashion,Male,958.52,1,Budget Frequent Buyers
+C1574,32,85.2,19,135.93,6,Fashion,Female,2582.67,2,VIP Loyalists
+C1575,52,103.0,6,240.14,94,Electronics,Male,1440.84,0,Premium Occasional Shoppers
+C1576,51,57.0,2,25.24,204,Grocery,Male,50.48,3,At-Risk / Inactive
+C1577,24,32.1,19,12.73,23,Home,Female,241.87,1,Budget Frequent Buyers
+C1578,29,35.0,26,35.69,1,Grocery,Male,927.94,1,Budget Frequent Buyers
+C1579,25,28.6,28,31.51,18,Grocery,Male,882.28,1,Budget Frequent Buyers
+C1580,63,97.6,5,158.86,153,Electronics,Male,794.3,0,Premium Occasional Shoppers
+C1581,37,94.4,8,163.35,149,Electronics,Male,1306.8,0,Premium Occasional Shoppers
+C1582,35,74.6,3,47.11,108,Home,Male,141.33,3,At-Risk / Inactive
+C1583,47,104.3,7,247.18,79,Home,Male,1730.26,0,Premium Occasional Shoppers
+C1584,51,64.0,4,193.16,98,Home,Male,772.64,0,Premium Occasional Shoppers
+C1585,30,35.0,28,33.36,20,Grocery,Male,934.08,1,Budget Frequent Buyers
+C1586,46,90.1,21,139.56,7,Beauty,Male,2930.76,2,VIP Loyalists
+C1587,53,76.4,5,172.69,149,Fashion,Male,863.45,0,Premium Occasional Shoppers
+C1588,35,70.2,23,129.41,10,Fashion,Male,2976.43,2,VIP Loyalists
+C1589,29,47.2,6,47.63,185,Fashion,Female,285.78,3,At-Risk / Inactive
+C1590,44,89.2,4,137.01,119,Fashion,Female,548.04,0,Premium Occasional Shoppers
+C1591,27,24.7,17,16.58,3,Fashion,Female,281.86,1,Budget Frequent Buyers
+C1592,37,60.6,6,33.63,296,Beauty,Female,201.78,3,At-Risk / Inactive
+C1593,24,52.9,25,31.26,44,Fashion,Female,781.5,1,Budget Frequent Buyers
+C1594,32,90.7,22,125.23,17,Home,Male,2755.06,2,VIP Loyalists
+C1595,54,101.5,27,151.63,2,Fashion,Male,4094.01,2,VIP Loyalists
+C1596,21,80.5,25,134.97,23,Fashion,Female,3374.25,2,VIP Loyalists
+C1597,35,44.0,27,17.23,27,Fashion,Male,465.21,1,Budget Frequent Buyers
+C1598,32,53.1,3,62.6,184,Beauty,Female,187.8,3,At-Risk / Inactive
+C1599,43,100.2,41,150.5,18,Electronics,Male,6170.5,2,VIP Loyalists

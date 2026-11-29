@@ -1,0 +1,5 @@
+Segment,Customers,Avg_Age,Avg_Income_k,Avg_Orders_per_Year,Avg_Order_Value,Avg_Days_Since_Last_Purchase,Total_Annual_Spend,Share_of_Customers_%,Share_of_Revenue_%,Top_Category
+VIP Loyalists,119,37.9,95.2,29.8,136.8,13.6,486649.9,19.8,64.7,Electronics
+Budget Frequent Buyers,181,26.6,34.1,25.6,27.2,23.3,125268.8,30.2,16.6,Grocery
+Premium Occasional Shoppers,121,49.3,89.0,5.4,173.7,109.8,113630.1,20.2,15.1,Electronics
+At-Risk / Inactive,179,43.5,55.3,4.2,35.9,190.1,26871.8,29.8,3.6,Grocery
